@@ -7,50 +7,20 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
-  "icon_theme": "Catppuccin Frappé",
-  "base_keymap": "VSCode",
-  "minimap": {
-    "show": "always",
+  "inlay_hints": {
+    "enabled": true
   },
+  "cli_default_open_behavior": "new_window",
+  "mermaid_font_family": "JetBrainsMono Nerd Font",
   "project_panel": {
-    "dock": "left",
-  },
-  "cursor_shape": "bar",
-  "cursor_blink": true,
-  "buffer_font_family": "JetBrains Mono",
-  "tab_size": 2,
-  "terminal": {
-    "font_size": 22.0,
-    "font_family": "Input Mono Narrow",
+    "dock": "left"
   },
   "vim_mode": true,
   "ui_font_size": 16,
-  "buffer_font_size": 25.0,
+  "buffer_font_size": 15,
   "theme": {
     "mode": "system",
-    "light": "One Light",
-    "dark": "One Dark Pro",
-  },
-  "lsp": {
-    "gopls": {
-      "binary": {
-        "path": "/Users/node/go/bin/gopls",
-      },
-    },
-  },
-  "languages": {
-    "Rust": {
-      "tab_size": 4,
-      "format_on_save": "on",
-      "formatter": "language_server",
-    },
-    "C++": {
-      "format_on_save": "on",
-      "formatter": {
-        "external": {
-          "command": "clang-format",
-        },
-      },
-    },
+    "light": "Ayu Light",
+    "dark": "GitHub Dark Default",
   },
 }
